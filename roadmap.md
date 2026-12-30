@@ -52,13 +52,16 @@ real-world production support operations.
 
 ### Implementation
 
-- [ ] Create Priority enum
-- [ ] Create IncidentStatus enum
-- [ ] Create Incident model
-- [ ] Generate incident IDs
-- [ ] Implement constructor validation
-- [ ] Set default status and creation timestamp
-- [ ] Create sample incidents in Main.java
+- [x] Create Priority enum
+- [x] Create IncidentStatus enum
+- [x] Create Incident model
+- [x] Generate incident IDs
+- [x] Implement constructor validation
+- [x] Set default status and creation timestamp
+- [x] Create sample incidents in Main.java
+- [x] Create separate IncidentValidator utility class
+- [x] Override toString()
+- [x] Handle invalid incidents using try-catch
 
 ## Day 2 - Incident Storage and Retrieval
 
