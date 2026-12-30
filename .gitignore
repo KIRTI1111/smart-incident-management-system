@@ -1,0 +1,22 @@
+# Maven build files
+target/
+
+# Compiled Java files
+*.class
+
+# VS Code settings
+.vscode/
+
+# IntelliJ settings
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
