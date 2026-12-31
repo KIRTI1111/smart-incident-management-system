@@ -1,7 +1,5 @@
 package com.kirti.enums;
 
-import java.time.LocalDateTime;
-
 public enum IncidentStatus {
 
     OPEN,

@@ -45,4 +45,8 @@ public class Incident {
                 + "]";
     }
 
+    public String getIncidentId() {
+        return incidentId;
+    }
+
 }

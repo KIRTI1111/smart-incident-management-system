@@ -1,7 +1,11 @@
 package com.kirti;
 
+import java.util.List;
+
 import com.kirti.enums.Priority;
 import com.kirti.model.Incident;
+import com.kirti.repository.IncidentRepository;
+import com.kirti.repository.InMemoryIncidentRepository;
 
 public class Main {
 
@@ -21,22 +25,27 @@ public class Main {
                 "ERR-401",
                 Priority.P2);
 
-        try {
-            Incident incident3 = new Incident(
-                    "   ",
-                    "Transaction failed",
-                    "Payment Service",
-                    "ERR-503",
-                    Priority.P1);
-            System.out.println(incident3);
-        } catch (IllegalArgumentException e) {
-            System.out.println("Invalid incident: " + e.getMessage());
+        IncidentRepository repository = new InMemoryIncidentRepository();
+
+        repository.save(incident1);
+        repository.save(incident2);
+
+        System.out.println("Incidents saved successfully");
+
+        Incident result = repository.findById("INC-101");
+        System.out.println("Retrieved incident: " + result);
+
+        List<Incident> allIncidents = repository.findAll();
+        System.out.println("Total incidents: " + allIncidents.size());
+        for (Incident incident : allIncidents) {
+            System.out.println(incident);
         }
 
-        System.out.println(incident1);
-        System.out.println(incident2);
-
-        System.out.println("Application continues running...");
+        try {
+            repository.save(incident1);
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        }
 
     }
 }

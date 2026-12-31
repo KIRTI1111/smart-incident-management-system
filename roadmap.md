@@ -77,12 +77,12 @@ real-world production support operations.
 
 ### Implementation
 
-- [ ] Create IncidentRepository interface
-- [ ] Create InMemoryIncidentRepository
-- [ ] Store incidents in HashMap
-- [ ] Retrieve incidents by ID
-- [ ] Retrieve all incidents
-- [ ] Prevent duplicate incident IDs
+- [x] Create IncidentRepository interface
+- [x] Create InMemoryIncidentRepository
+- [x] Store incidents in HashMap
+- [x] Retrieve incidents by ID
+- [x] Retrieve all incidents
+- [x] Prevent duplicate incident IDs
 
 ## Day 3 - Incident Lifecycle Management
 

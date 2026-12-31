@@ -2,8 +2,32 @@
 
 ## Current Status
 
-- Completed: Day 1
-- Next Session: Day 2 - Incident Storage and Retrieval
+- Completed: Days 1 and 2
+- Next session: Day 3 - Incident Lifecycle Management
+
+## Day 2 - 31 December 2026
+
+### Incident storage and retrieval
+
+- Added getIncidentId() and defined save(), findById() and findAll() in IncidentRepository.
+- Implemented InMemoryIncidentRepository with a HashMap keyed by incident ID.
+- Rejected null incidents and used putIfAbsent() to preserve existing entries.
+- Returned a separate ArrayList of incident references from findAll().
+
+### Verification
+
+Main saved two incidents, retrieved INC-101, listed both incidents and caught the duplicate save of INC-101.
+
+### Revision notes
+
+- A final map reference still allows changes to the entries.
+- putIfAbsent() returns the existing incident on a duplicate. Our repository throws the exception.
+- Lookup takes O(1) on average. Insertion takes amortized O(1) on average because occasional resizing costs are spread across many inserts.
+- Listing all incidents takes time proportional to map capacity plus entry count.
+
+### Next session
+
+Start Day 3 with IncidentService and review the rules for status transitions.
 
 ## Day 1 - 30 December 2026
 
@@ -55,7 +79,7 @@ Day 2 - Incident Storage and Retrieval
 - Repository interface
 - InMemoryIncidentRepository implementation
 
-## Current Status
+## Historical setup status
 
 - Current Day: Day 0
 - Current Phase: Project Setup
