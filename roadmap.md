@@ -98,8 +98,8 @@ real-world production support operations.
 ### Implementation
 
 - [ ] Create IncidentService
-- [ ] Create IncidentNotFoundException
-- [ ] Create InvalidStatusTransitionException
+- [x] Create IncidentNotFoundException
+- [x] Create InvalidStatusTransitionException
 - [ ] Implement status transitions
 - [ ] Resolve incidents
 - [ ] Reopen incidents

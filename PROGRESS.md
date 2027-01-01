@@ -2,8 +2,25 @@
 
 ## Current Status
 
-- Completed: Days 1 and 2
-- Next session: Day 3 - Incident Lifecycle Management
+- Completed Days 1, 2 and 3A
+- Next session is Day 3B, incident status transitions
+
+## Day 3A - 1 January 2027
+
+### Custom exceptions
+
+- Added `IncidentNotFoundException` to report a missing incident by ID.
+- Added `InvalidStatusTransitionException` with the current and requested `IncidentStatus` values.
+- Compiled all main Java sources with `javac --release 21`.
+
+### Revision notes
+
+- Java requires callers to catch or declare checked exceptions. Both new exceptions extend `RuntimeException`, so they can propagate without a `throws` declaration.
+- The constructor passes the message to its parent with `super(message)`. A handler can retrieve it with `getMessage()`.
+
+### Next session
+
+Match the exception's numeric ID parameter to the repository's string IDs such as `INC-101`. Then implement `IncidentService` and use a switch expression to validate resolve and reopen operations. Practise `throw`, `throws` and `try-catch` with invalid operations.
 
 ## Day 2 - 31 December 2026
 
